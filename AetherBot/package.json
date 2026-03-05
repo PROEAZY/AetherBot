@@ -1,0 +1,15 @@
+{
+  "name": "aetherbot",
+  "version": "1.0.0",
+  "description": "Intelligent Discord bot for ProEazyOfficial",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "openai": "^4.28.4"
+  }
+}
